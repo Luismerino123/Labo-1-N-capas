@@ -1,0 +1,7 @@
+com/labo1/Labo1Application.class
+com/labo1/pokedex/model/Pokemon.class
+com/labo1/pokedex/common/PokemonList.class
+com/labo1/pokedex/model/Pokemon$PokemonBuilder.class
+com/labo1/pokedex/repositories/PokemonRepository.class
+com/labo1/pokedex/components/PokemonRunner.class
+com/labo1/pokedex/services/PokemonService.class
